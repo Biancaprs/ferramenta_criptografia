@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.6, pytest-9.2.0, pluggy-1.7.0 -- .\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: .
+configfile: pytest.ini
+testpaths: tests
+collecting ... collected 32 items
+
+tests/test_extras.py::test_hash_arquivo_vazio PASSED                     [  3%]
+tests/test_extras.py::test_hash_arquivo_grande PASSED                    [  6%]
+tests/test_extras.py::test_check_com_espacos_na_referencia PASSED        [  9%]
+tests/test_extras.py::test_assinar_arquivo_binario PASSED                [ 12%]
+tests/test_extras.py::test_assinatura_de_outro_documento PASSED          [ 15%]
+tests/test_extras.py::test_assinatura_vazia PASSED                       [ 18%]
+tests/test_seguranca.py::test_ti01_hash_correto PASSED                   [ 21%]
+tests/test_seguranca.py::test_ti01_hash_vetor_conhecido PASSED           [ 25%]
+tests/test_seguranca.py::test_ti01_check_confere PASSED                  [ 28%]
+tests/test_seguranca.py::test_ti01_check_aceita_maiusculas PASSED        [ 31%]
+tests/test_seguranca.py::test_ti02_arquivo_modificado_diverge PASSED     [ 34%]
+tests/test_seguranca.py::test_ti02_alteracao_de_um_byte PASSED           [ 37%]
+tests/test_seguranca.py::test_ti03_pem_validos PASSED                    [ 40%]
+tests/test_seguranca.py::test_ti03_keygen_nao_sobrescreve PASSED         [ 43%]
+tests/test_seguranca.py::test_ti04_assinatura_valida PASSED              [ 46%]
+tests/test_seguranca.py::test_ti04_assinatura_sem_prehash PASSED         [ 50%]
+tests/test_seguranca.py::test_ti05_arquivo_alterado_apos_assinatura PASSED [ 53%]
+tests/test_seguranca.py::test_ti05_assinatura_adulterada PASSED          [ 56%]
+tests/test_seguranca.py::test_ti06_outra_chave_publica PASSED            [ 59%]
+tests/test_seguranca.py::test_vetor_rfc8032 PASSED                       [ 62%]
+tests/test_seguranca.py::test_erro_arquivo_inexistente PASSED            [ 65%]
+tests/test_seguranca.py::test_erro_caminho_diretorio PASSED              [ 68%]
+tests/test_seguranca.py::test_erro_hash_referencia_invalido PASSED       [ 71%]
+tests/test_seguranca.py::test_erro_check_arquivo_inexistente PASSED      [ 75%]
+tests/test_seguranca.py::test_erro_chave_publica_no_sign PASSED          [ 78%]
+tests/test_seguranca.py::test_erro_chave_privada_no_verify PASSED        [ 81%]
+tests/test_seguranca.py::test_erro_chave_corrompida PASSED               [ 84%]
+tests/test_seguranca.py::test_erro_chave_de_outro_algoritmo PASSED       [ 87%]
+tests/test_seguranca.py::test_assinatura_com_tamanho_errado PASSED       [ 90%]
+tests/test_seguranca.py::test_assinatura_inexistente PASSED              [ 93%]
+tests/test_seguranca.py::test_comando_desconhecido PASSED                [ 96%]
+tests/test_seguranca.py::test_argumentos_faltando PASSED                 [100%]
+
+============================= 32 passed in 13.43s =============================

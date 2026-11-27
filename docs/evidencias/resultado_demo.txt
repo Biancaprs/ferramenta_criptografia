@@ -1,0 +1,27 @@
+== TI01: hash
+95f95036cbd4ac7a8a685bee5fc184df44cc6197bcb654d2eeb9406c61494874
+Hash calculado : 95f95036cbd4ac7a8a685bee5fc184df44cc6197bcb654d2eeb9406c61494874
+Hash referência: 95f95036cbd4ac7a8a685bee5fc184df44cc6197bcb654d2eeb9406c61494874
+HASH CONFERE: o arquivo corresponde à referência.
+exit=0
+== TI02: arquivo modificado
+Hash calculado : d7ec15d450f0434e758cdd6fa0f80ff3f105f97afad9531dabec841ae46918f4
+Hash referência: 95f95036cbd4ac7a8a685bee5fc184df44cc6197bcb654d2eeb9406c61494874
+HASH DIVERGENTE: o arquivo NÃO corresponde à referência.
+exit=1
+== TI03: keygen
+Par de chaves Ed25519 gerado.
+Chave privada (PKCS#8): exemplos/saida/chave_privada.pem
+Chave pública (SPKI)  : exemplos/saida/chave_publica.pem
+== TI04: assinar e verificar
+Assinatura Ed25519 gerada: exemplos/saida/assinatura.sig (64 bytes)
+ASSINATURA VÁLIDA
+exit=0
+== TI06: outra chave publica
+ASSINATURA INVÁLIDA
+Motivo: o arquivo foi alterado, a assinatura foi adulterada ou a chave pública não corresponde.
+exit=1
+== TI05: arquivo alterado apos assinatura
+ASSINATURA INVÁLIDA
+Motivo: o arquivo foi alterado, a assinatura foi adulterada ou a chave pública não corresponde.
+exit=1
