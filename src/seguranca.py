@@ -33,6 +33,22 @@ def cmd_check(args):
     return FALHA
 
 
+def cmd_sign(args):
+    crypto_ops.sign_file(args.arquivo, args.chave_privada, args.assinatura)
+    print(f"Assinatura Ed25519 gerada: {args.assinatura} ({crypto_ops.SIG_SIZE} bytes)")
+    return OK
+
+
+def cmd_verify(args):
+    valida, motivo = crypto_ops.verify_file(args.arquivo, args.chave_publica, args.assinatura)
+    if valida:
+        print("ASSINATURA VÁLIDA")
+        return OK
+    print("ASSINATURA INVÁLIDA")
+    print(f"Motivo: {motivo}.")
+    return FALHA
+
+
 class Parser(argparse.ArgumentParser):
     def error(self, message):
         self.print_usage(sys.stderr)
@@ -59,6 +75,18 @@ def build_parser():
     p.add_argument("arquivo")
     p.add_argument("hash_referencia")
     p.set_defaults(func=cmd_check)
+
+    p = sub.add_parser("sign", help="assina um arquivo com a chave privada")
+    p.add_argument("arquivo")
+    p.add_argument("chave_privada")
+    p.add_argument("assinatura")
+    p.set_defaults(func=cmd_sign)
+
+    p = sub.add_parser("verify", help="verifica a assinatura de um arquivo com a chave pública")
+    p.add_argument("arquivo")
+    p.add_argument("chave_publica")
+    p.add_argument("assinatura")
+    p.set_defaults(func=cmd_verify)
 
     return parser
 

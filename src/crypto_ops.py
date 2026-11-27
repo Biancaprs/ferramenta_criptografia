@@ -3,10 +3,12 @@ import hmac
 import os
 import re
 
+from cryptography.exceptions import InvalidSignature, UnsupportedAlgorithm
 from cryptography.hazmat.primitives import serialization
-from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 
 HASH_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+SIG_SIZE = 64
 
 
 class ToolError(Exception):
@@ -94,3 +96,55 @@ def generate_keypair(priv_path, pub_path, sobrescrever=False):
     )
     write_bytes(priv_path, priv_pem, "Chave privada", 0o600)
     write_bytes(pub_path, pub_pem, "Chave pública")
+
+
+def load_private_key(path):
+    dados = read_bytes(path, "Arquivo da chave privada")
+    if b"PUBLIC KEY" in dados:
+        raise ToolError(f"'{path}' contém uma chave pública; para assinar use a chave privada.")
+    try:
+        chave = serialization.load_pem_private_key(dados, password=None)
+    except TypeError:
+        raise ToolError(f"A chave privada '{path}' está protegida por senha, o que não é suportado.") from None
+    except (ValueError, UnsupportedAlgorithm):
+        raise ToolError(f"'{path}' não é uma chave privada PEM PKCS#8 válida.") from None
+    if not isinstance(chave, Ed25519PrivateKey):
+        raise ToolError(f"Chave incompatível: '{path}' não é uma chave privada Ed25519.")
+    return chave
+
+
+def load_public_key(path):
+    dados = read_bytes(path, "Arquivo da chave pública")
+    if b"PRIVATE KEY" in dados:
+        raise ToolError(f"'{path}' contém uma chave privada; para verificar use a chave pública.")
+    try:
+        chave = serialization.load_pem_public_key(dados)
+    except (ValueError, UnsupportedAlgorithm):
+        raise ToolError(f"'{path}' não é uma chave pública PEM SubjectPublicKeyInfo válida.") from None
+    if not isinstance(chave, Ed25519PublicKey):
+        raise ToolError(f"Chave incompatível: '{path}' não é uma chave pública Ed25519.")
+    return chave
+
+
+def sign_file(path, priv_path, sig_path):
+    dados = read_bytes(path)
+    chave = load_private_key(priv_path)
+    if os.path.abspath(sig_path) in (os.path.abspath(path), os.path.abspath(priv_path)):
+        raise ToolError("O arquivo de assinatura não pode sobrescrever o documento nem a chave.")
+    check_output_file(sig_path, "Arquivo de assinatura", sobrescrever=True)
+    assinatura = chave.sign(dados)
+    write_bytes(sig_path, assinatura, "Assinatura")
+    return assinatura
+
+
+def verify_file(path, pub_path, sig_path):
+    dados = read_bytes(path)
+    chave = load_public_key(pub_path)
+    assinatura = read_bytes(sig_path, "Arquivo de assinatura")
+    if len(assinatura) != SIG_SIZE:
+        return False, f"a assinatura deve ter {SIG_SIZE} bytes, mas o arquivo tem {len(assinatura)}"
+    try:
+        chave.verify(assinatura, dados)
+    except InvalidSignature:
+        return False, "o arquivo foi alterado, a assinatura foi adulterada ou a chave pública não corresponde"
+    return True, ""
