@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Chaves e assinaturas geradas localmente (nunca versionar chaves privadas)
+*.pem
+*.sig
+exemplos/saida/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
