@@ -1,0 +1,7 @@
+INSTITUTO FICTICIO DE ENSINO
+CERTIFICADO DE CONCLUSAO
+
+Certificamos que Fulano de Tal concluiu o curso de Exemplo de Seguranca
+da Informacao, com carga horaria de 40 horas.
+
+Documento ficticio, criado apenas para testes da ferramenta.
