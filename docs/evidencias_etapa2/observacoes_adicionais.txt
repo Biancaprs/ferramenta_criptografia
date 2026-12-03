@@ -1,0 +1,47 @@
+Observações adicionais (testes não obrigatórios)
+======================================================================
+
+# OBS-01 — `sign` usando o próprio documento como arquivo de saída da assinatura
+
+$ python ~\grupo_avaliado\src\seguranca.py keygen priv.pem pub.pem
+Chave privada gerada: priv.pem
+Chave publica gerada: pub.pem
+[código de saída: 0]
+
+$ python ~\grupo_avaliado\src\seguranca.py sign documento.txt priv.pem documento.txt
+Assinatura gerada: documento.txt
+[código de saída: 0]
+
+# Tamanho do documento antes: 195 bytes; depois: 64 bytes. Conteúdo original PERDIDO (substituído pela assinatura).
+
+# OBS-02 — `keygen` sobre arquivos de chave já existentes
+
+$ python ~\grupo_avaliado\src\seguranca.py keygen k_priv.pem k_pub.pem    # primeira geração
+Chave privada gerada: k_priv.pem
+Chave publica gerada: k_pub.pem
+[código de saída: 0]
+
+$ python ~\grupo_avaliado\src\seguranca.py keygen k_priv.pem k_pub.pem    # segunda geração, mesmos caminhos
+Chave privada gerada: k_priv.pem
+Chave publica gerada: k_pub.pem
+[código de saída: 0]
+
+# Chave privada SUBSTITUÍDA sem aviso ou confirmação.
+
+# Tratamento de erros (verificação complementar)
+
+$ python ~\grupo_avaliado\src\seguranca.py hash nao_existe.txt    # arquivo inexistente
+[stderr] ERRO: arquivo inexistente: 'nao_existe.txt'
+[código de saída: 2]
+
+$ python ~\grupo_avaliado\src\seguranca.py check k_pub.pem abc123    # hash de referência malformado
+[stderr] ERRO: hash de referencia invalido: esperado 64 caracteres hexadecimais
+[código de saída: 2]
+
+$ python ~\grupo_avaliado\src\seguranca.py sign k_pub.pem k_pub.pem x.sig    # chave pública no lugar da privada
+[stderr] ERRO: 'k_pub.pem' nao e uma chave privada PEM (PKCS#8) valida
+[código de saída: 2]
+
+$ python ~\grupo_avaliado\src\seguranca.py verify k_pub.pem k_priv.pem x.sig    # chave privada no lugar da pública
+[stderr] ERRO: 'k_priv.pem' nao e uma chave publica PEM (SubjectPublicKeyInfo) valida
+[código de saída: 2]

@@ -318,7 +318,7 @@ def main():
     v = Validacao(avaliada, a.saida, trabalho)
     amb = ambiente(a.repo_avaliado)
     with open(os.path.join(a.saida, "ambiente.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(amb) + f"\nComando da ferramenta avaliada: {a.avaliada}\n")
+        f.write("\n".join(amb) + f"\nComando da ferramenta avaliada: {v._limpar(a.avaliada)}\n")
     print("\n".join(amb), "\n")
 
     v.teste("T02", "SHA-256 com hash de referência conhecido", "hash correspondente", lambda: t02(v))
