@@ -1,0 +1,73 @@
+Script started on 2026-12-03 16:14:07-04:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="131" LINES="29"]
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mdate; cat /etc/os-release; uname -a; pyth[27m[7mo[27m[7mn3 --version[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ date; cat /etc/os-release; uname -a; python3 --version
+[?2004lThu Dec  3 16:14:15 -04 2026
+PRETTY_NAME="Ubuntu 26.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04 (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+Linux DESKTOP-NDKEFE4 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 GNU/Linux
+Python 3.14.4
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mgit remote -v[27mgit remote -v[Kv
+[?2004lorigin	https://github.com/devmatheus-art/seguranca-grupo-matheus_e_luana.git (fetch)
+origin	https://github.com/devmatheus-art/seguranca-grupo-matheus_e_luana.git (push)
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mgit describe --tags[27mgit describe --tags[Ks
+[?2004lv1.0-entrega
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mgit rev-parse HEAD[27mgit rev-parse HEAD
+[?2004l42c5e43daa0f48bf56ffb61b1b5d521793cc93ea
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mgit status[27mgit status[Ks
+[?2004l[31mHEAD detached at [mv1.0-entrega
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mdoc.sig[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpip list[27mpip list
+[?2004lPackage      Version
+------------ -------
+cffi         2.1.1
+cryptography 51.0.0
+iniconfig    2.3.1
+packaging    26.4
+pip          25.1.1
+pluggy       1.7.0
+pycparser    3.12
+Pygments     2.21.0
+pytest       9.2.0
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mcat requirements.txt[27mcat requirements.txt
+[?2004lcryptography>=38.0.1
+pytest>=7.0
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpython3 src/seguranca.py hash exemplos/do[27m[7mc[27m[7mumento.txt[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py hash exemplos/documento.txt
+[?2004ledcd19f2ecb91ce22c3fdb1198430f5212715f789e08660f4931b4b520e4e0fa
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py hash exemplos/documento.txt[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [21Pcat requirements.txt
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[12Ppip lis[Cgit statusrev-parse HEADdescribe --tags[6Premote -vdate; cat /etc/os-release; uname -a; python3 --version[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ exit[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit statusecho "codigo de saida: $?"
+[?2004lcodigo de saida: 0
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpython3 src/seguranca.py check exemplos/d[27m[7mo[27m[7mcumento.txt edcd19f2ecb91ce22c3fdb1198430f5212715f789e08660f4931b4b520e4e0fa[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py check exemplos/documento.txt edcd19f2ecb91ce22c3fdb1198430f5212715f789e08660f4931b4b520e4e0fa[Ka
+[?2004lHASH CONFERE
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py check exemplos/documento.txt edcd19f2ecb91ce22c3fdb1198430f5212715f789e08660f4931b4b520e4e0fa[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [15Pecho "codigo de saida: $?"
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lcodigo de saida: 0
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpython3 src/seguranca.py keygen priv.pem [27m[7mp[27m[7mub.pem[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py keygen priv.pem pub.pem
+[?2004lChave privada gerada: priv.pem
+Chave publica gerada: pub.pem
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpython3 src/seguranca.py sign exemplos/do[27m[7mc[27m[7mumento.txt priv.pem doc.sig[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py sign exemplos/documento.txt priv.pem doc.sig
+[?2004lAssinatura gerada: doc.sig
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [7mpython3 src/seguranca.py verify exemplos/[27m[7md[27m[7mocumento.txt pub.pem doc.sig[27m[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py verify exemplos/documento.txt pub.pem doc.sig
+[?2004lASSINATURA VALIDA
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ python3 src/seguranca.py verify exemplos/documento.txt pub.pem doc.sig[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csign exemplos/doc[1Pumento.txt priv[C[C[C[C[C[C[C[C[C[C[C[C[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckeygen priv.pem p[Cb.pem[K[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [15Pecho "codigo de saida: $?"
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 src/seguranca.py check exemplos/documento.txt edcd19f2ecb91ce22c3fdb1198430f5212715f789e08660f4931b4b520e4e0fa[A]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ [15Pecho "codigo de saida: $?"
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lcodigo de saida: 0
+[?2004h]0;ronald@DESKTOP-NDKEFE4: /mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[01;32mronald@DESKTOP-NDKEFE4[00m:[01;34m/mnt/c/Users/ronald/Documents/bia/seguranca-cripto/grupo_avaliado[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-03 16:19:33-04:00 [COMMAND_EXIT_CODE="0"]
