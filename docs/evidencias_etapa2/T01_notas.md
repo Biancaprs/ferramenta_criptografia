@@ -16,4 +16,4 @@ O commit avaliado (`42c5e43daa0f48bf56ffb61b1b5d521793cc93ea`, tag `v1.0-entrega
 
 - Os erros de digitação nos comandos (por exemplo, `pub.pem]`) foram nossos, não da ferramenta avaliada. O arquivo gerado por engano foi removido e não faz parte do código avaliado.
 - O `keygen` sobrescreveu `priv.pem` e `pub.pem` já existentes sem avisar. Isso entra nas observações adicionais do relatório e não reprova o T01.
-- O T01 foi classificado como RE, de gravidade baixa (NC-01): a criação do venv descrita no README falhou por falta do `python3.14-venv`, pacote que não consta nos requisitos. Depois do ajuste, a instalação, o exemplo, o `demo.sh` e o `pytest` funcionaram.
+- O T01 foi classificado inicialmente como RE, de gravidade baixa (NC-01), e depois reclassificado como AP com observação (OBS-03 no relatório), após reavaliação da dupla. A criação do venv, marcada como opcional no README, falhou por falta do `python3.14-venv`, pacote que não consta nos requisitos. Depois do ajuste, a instalação, o exemplo, o `demo.sh` e o `pytest` (10 passed) funcionaram.
