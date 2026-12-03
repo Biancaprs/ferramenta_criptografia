@@ -9,7 +9,7 @@
 | **Repositório avaliado** | https://github.com/devmatheus-art/seguranca-grupo-matheus_e_luana |
 | **Versão avaliada** | tag `v1.0-entrega`, commit `42c5e43daa0f48bf56ffb61b1b5d521793cc93ea` |
 | **Data da execução** | 03/12/2026 |
-| **Issue de comunicação** | __LINK_DA_ISSUE__ |
+| **Issue de comunicação** | https://github.com/devmatheus-art/seguranca-grupo-matheus_e_luana/issues/1 |
 
 A avaliação foi feita sobre a versão oficialmente entregue (tag `v1.0-entrega`). Commits enviados ao repositório depois dessa tag não foram considerados. O código avaliado não foi modificado.
 
