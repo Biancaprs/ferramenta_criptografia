@@ -1,0 +1,18 @@
+T05 — Assinar e verificar o arquivo original
+Resultado esperado: assinatura válida
+======================================================================
+
+$ python ~\grupo_avaliado\src\seguranca.py sign docs\evidencias_etapa2\_trabalho\documento.txt docs\evidencias_etapa2\_trabalho\ava_priv.pem docs\evidencias_etapa2\_trabalho\ava_assinatura.sig
+Assinatura gerada: ava_assinatura.sig
+[código de saída: 0]
+
+# Tamanho do arquivo de assinatura: 64 bytes
+
+# Confirmação independente (biblioteca cryptography): assinatura Ed25519 válida sobre os bytes originais.
+
+$ python ~\grupo_avaliado\src\seguranca.py verify docs\evidencias_etapa2\_trabalho\documento.txt docs\evidencias_etapa2\_trabalho\ava_pub.pem docs\evidencias_etapa2\_trabalho\ava_assinatura.sig
+ASSINATURA VALIDA
+[código de saída: 0]
+
+======================================================================
+ESTADO: AP — assinatura de 64 bytes aceita (código 0) e confirmada de forma independente

@@ -1,0 +1,12 @@
+T06 — Alterar o arquivo após a assinatura
+Resultado esperado: assinatura rejeitada
+======================================================================
+
+# Documento alterado em 1 byte (penúltimo); assinatura original mantida.
+
+$ python ~\grupo_avaliado\src\seguranca.py verify docs\evidencias_etapa2\_trabalho\documento_alterado.txt docs\evidencias_etapa2\_trabalho\ava_pub.pem docs\evidencias_etapa2\_trabalho\ava_assinatura.sig
+ASSINATURA INVALIDA
+[código de saída: 1]
+
+======================================================================
+ESTADO: AP — assinatura rejeitada (código 1)

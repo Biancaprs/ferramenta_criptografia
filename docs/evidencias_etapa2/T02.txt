@@ -1,0 +1,12 @@
+T02 — SHA-256 com hash de referência conhecido
+Resultado esperado: hash correspondente
+======================================================================
+
+# Hash de referência calculado de forma independente (Python hashlib): 02e3f795085e2df5ea063441a396ac69704b1c6c13f670e361934f1e4f95e903
+
+$ python ~\grupo_avaliado\src\seguranca.py hash docs\evidencias_etapa2\_trabalho\documento.txt
+02e3f795085e2df5ea063441a396ac69704b1c6c13f670e361934f1e4f95e903
+[código de saída: 0]
+
+======================================================================
+ESTADO: AP — hash idêntico à referência independente, 64 hex minúsculos

@@ -1,0 +1,17 @@
+T04 — Gerar par de chaves Ed25519
+Resultado esperado: chaves válidas nos formatos exigidos
+======================================================================
+
+$ python ~\grupo_avaliado\src\seguranca.py keygen docs\evidencias_etapa2\_trabalho\ava_priv.pem docs\evidencias_etapa2\_trabalho\ava_pub.pem
+Chave privada gerada: ava_priv.pem
+Chave publica gerada: ava_pub.pem
+[código de saída: 0]
+
+# Tipo da chave privada: Ed25519PrivateKey; pública: Ed25519PublicKey
+
+# A chave pública corresponde à chave privada.
+
+# Cabeçalhos: -----BEGIN PRIVATE KEY----- / -----BEGIN PUBLIC KEY-----
+
+======================================================================
+ESTADO: AP — PKCS#8 e SubjectPublicKeyInfo válidos, Ed25519, par correspondente

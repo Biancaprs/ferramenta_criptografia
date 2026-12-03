@@ -1,0 +1,11 @@
+Data/hora: 2026-12-03 16:32:56 -0400
+Sistema operacional: Windows-11-10.0.26200-SP0
+Python (roteiro e nossa ferramenta): 3.12.6
+cryptography: 50.0.2
+Repositório avaliado: https://github.com/devmatheus-art/seguranca-grupo-matheus_e_luana.git
+  commit: 42c5e43daa0f48bf56ffb61b1b5d521793cc93ea
+  tag(s) no commit: v1.0-entrega
+Nosso repositório: https://github.com/Biancaprs/ferramenta_criptografia.git
+  commit: ce5c2ad1957037a04d5aa41bb653d7dcac5065ac
+  tag(s) no commit: v1.0-entrega
+Comando da ferramenta avaliada: python C:\Users\braga\grupo_avaliado\src\seguranca.py

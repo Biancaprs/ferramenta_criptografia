@@ -1,0 +1,32 @@
+T08 — Interoperabilidade: assinatura da nossa ferramenta
+Resultado esperado: assinatura válida
+======================================================================
+
+# Artefatos produzidos pela ferramenta do GRUPO AVALIADOR:
+
+$ python src\seguranca.py keygen docs\evidencias_etapa2\_trabalho\nossa_priv.pem docs\evidencias_etapa2\_trabalho\nossa_pub.pem
+Par de chaves Ed25519 gerado.
+Chave privada (PKCS#8): nossa_priv.pem
+Chave pública (SPKI)  : nossa_pub.pem
+[código de saída: 0]
+
+$ python src\seguranca.py sign docs\evidencias_etapa2\_trabalho\documento.txt docs\evidencias_etapa2\_trabalho\nossa_priv.pem docs\evidencias_etapa2\_trabalho\nossa_assinatura.sig
+Assinatura Ed25519 gerada: nossa_assinatura.sig (64 bytes)
+[código de saída: 0]
+
+# Assinatura gerada: 64 bytes. Chave pública: PEM SubjectPublicKeyInfo.
+
+# Verificação na ferramenta do GRUPO AVALIADO (mesmo arquivo, assinatura e chave pública):
+
+$ python ~\grupo_avaliado\src\seguranca.py verify docs\evidencias_etapa2\_trabalho\documento.txt docs\evidencias_etapa2\_trabalho\nossa_pub.pem docs\evidencias_etapa2\_trabalho\nossa_assinatura.sig
+ASSINATURA VALIDA
+[código de saída: 0]
+
+# Contraprova informativa: assinatura da ferramenta avaliada verificada pela nossa ferramenta:
+
+$ python src\seguranca.py verify docs\evidencias_etapa2\_trabalho\documento.txt docs\evidencias_etapa2\_trabalho\ava_pub.pem docs\evidencias_etapa2\_trabalho\ava_assinatura.sig
+ASSINATURA VÁLIDA
+[código de saída: 0]
+
+======================================================================
+ESTADO: AP — assinatura da nossa ferramenta aceita pela ferramenta avaliada (código 0)

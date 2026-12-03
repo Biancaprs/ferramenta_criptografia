@@ -1,0 +1,18 @@
+T03 — Modificar arquivo e comparar com hash original
+Resultado esperado: divergência identificada
+======================================================================
+
+$ python ~\grupo_avaliado\src\seguranca.py check docs\evidencias_etapa2\_trabalho\documento.txt 02e3f795085e2df5ea063441a396ac69704b1c6c13f670e361934f1e4f95e903    # arquivo original: deve conferir
+HASH CONFERE
+[código de saída: 0]
+
+# Byte 0 alterado: hash após modificação = 0a6fded7408d52dcc81ec048df642e4597495888b6b823a463f3112f7b28aab3
+
+$ python ~\grupo_avaliado\src\seguranca.py check docs\evidencias_etapa2\_trabalho\documento_modificado.txt 02e3f795085e2df5ea063441a396ac69704b1c6c13f670e361934f1e4f95e903    # arquivo modificado: deve divergir
+HASH DIVERGENTE
+  calculado:  0a6fded7408d52dcc81ec048df642e4597495888b6b823a463f3112f7b28aab3
+  referencia: 02e3f795085e2df5ea063441a396ac69704b1c6c13f670e361934f1e4f95e903
+[código de saída: 1]
+
+======================================================================
+ESTADO: AP — original conferiu (código 0); modificado divergiu (código 1)
